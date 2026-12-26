@@ -356,3 +356,13 @@ test('recipients_are_told_one_choice_and_no_change', () => {
   assert.match(screen({ screen: 'choosing', tier: 101, choices: [] }), /choose one thing, once/);
   assert.match(screen({ screen: 'choosing', tier: 101, choices: [] }), /isn't saved for later/);
 });
+
+test('ended_demo_takes_no_new_gifts_and_calls_no_agent', async () => {
+  const { config } = await import('./config.js');
+  assert.equal(config.ended, true);
+  assert.equal(config.api, null);
+  const html = screen({ screen: 'ended' });
+  assert.match(html, /demo has ended/i);
+  assert.match(html, /demo\.mp4/);
+  assert.doesNotMatch(html, /id="give"|zcash:|Seal it|undefined/);
+});

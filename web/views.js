@@ -167,6 +167,7 @@ const VIEWS = {
   limit_reached: () => notice('We\'ve run out for today', 'Your gift is safe and still yours. Please come back tomorrow.'),
   needs_human: () => notice('Something went wrong on our side', 'Your gift isn\'t lost. A person needs to look at it, so please ask whoever sent it to contact zshagun.'),
   service_down: () => notice('zshagun isn\'t answering right now', 'Your gift is safe. Please try again in a minute.', '<button class="gold" data-reload="1">Try again</button>'),
+  ended: () => notice('This demo has ended', 'zshagun was a testnet demo built at the Free Society Hack in November 2026. Its agent is switched off, so this page no longer seals or opens gifts, and a payment to it would not arrive.', '<p><a href="demo.mp4">Watch the 2-minute film</a> · <a href="https://github.com/cryppit/zshagun" rel="noreferrer noopener">How it worked</a></p>'),
   bad_link: () => notice('This link looks incomplete', 'Part of it may have been cut off. Ask the sender to send it again, and open the whole link.'),
 };
 

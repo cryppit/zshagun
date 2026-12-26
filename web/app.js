@@ -137,7 +137,9 @@ root.addEventListener('submit', async (e) => {
 
 window.addEventListener('hashchange', () => location.reload());
 
-if (location.hash.length > 1) {
+if (config.ended) {
+  show({ screen: 'ended' });
+} else if (location.hash.length > 1) {
   show({ screen: 'buying' });
   refresh();
 } else {

@@ -1,5 +1,7 @@
 # zshagun
 
+> **Status, 26 Dec 2026:** the hosted agent is switched off, and the live page says the demo has ended. `npm run demo` still runs the whole flow on your machine.
+
 > zshagun lets you send a private gift from shielded Zcash as a link: the person opens it, picks a phone recharge or gift card, and gets it in seconds, with no wallet, no app and no account.
 
 | | |
